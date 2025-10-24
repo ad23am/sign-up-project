@@ -1,0 +1,148 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+.header-home {
+    background-image: url("../media/download.jpg");
+    height: 150px;
+    background-size: cover;
+}
+
+
+.header-home div div  h3 {
+    font-size: 10px;
+    color: white;
+}
+
+
+.header-home div {
+    margin-left: 5px;
+}
+
+.header-home div div div {
+    background-color: #5ea48dcc;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+    padding: 14px 11px !important;
+}
+
+.main-home h4 {
+    font-size: 10px;
+    font-family: monospace;
+    margin-top: 4px;
+    color: #0c4d4f;
+}
+
+.main-home hr {
+    width: 25% !important;
+    margin: auto;
+    margin-top: -7px;
+    background-color: #e98317;
+}
+
+.main-home img {
+    width: 100%;
+    height: 60px;
+    margin-top: 25px;
+}
+
+.main-home h5 {
+    font-size: 7px;
+    font-family: monospace;
+    font-weight: bold;
+    color: #439da5;
+
+}
+
+.main-home p {
+    font-size: 5px;
+    color: black;
+}
+
+/* start 2nd section */
+
+.section-one{
+    background: url("../media/Path\ 62.png"),url("../media/i-love-my-job-so-much_329181-2178.png");
+    height: 160px;
+    background-size: cover;
+}
+
+
+section h4 {
+    font-size: 6px;
+    font-family: monospace;
+    color: white;
+}
+
+section img {
+    width: 100%;
+    height: auto;
+    margin-right: 0px;
+
+}
+
+section h5 {
+    font-size: 5px;
+    font-family: monospace;
+}
+
+section p {
+    font-size: 3px;
+    font-family: monospace;
+}
+
+section .work {
+    background-color: white;
+    padding: 1px 1px;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+    margin-left: -10px;
+}
+
+/* end 2nd section */
+
+/* start footer home section */
+
+.footer-home {
+    background-color: #0f7b65;
+    height: 150px;
+    border-top-left-radius:50px ;
+    border-top-right-radius: 50px;
+    margin-top: 10px;
+}
+
+.footer-home h2 {
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+.footer-home p {
+    font-size: 8px;
+}
+
+.footer-home a {
+    font-size: 8px;
+}
+
+.footer-home h5 {
+    font-size: 13px;
+    color: hsl(10.62deg 70.19% 68.43%);
+}
+
+.footer-home h2 ,
+.footer-home p,
+.footer-home a{
+    font-family: monospace;
+    text-decoration: none;
+    color: white;
+
+}
+
+/* end footer home section */
